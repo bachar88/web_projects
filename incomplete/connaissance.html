@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+  <div class="desg">
+    <div class="title">Bienvenue</div>
+    <div class="subtitle">Faisons connaissance!</div>
+    <form action="connaissance.php" method="post">
+      <div>
+        <input id="nom" name="nom" class="input" type="text" placeholder="Nom complet">
+      </div>
+      <div>
+        <label for="">Genre</label>
+        <label><input type="radio" name="genre" value="G" checked> Garçon</label>
+        <label><input type="radio" name="genre" value="F"> Fille</label>
+      </div>
+      <div>
+        <label for="">Couleurs préférées</label>
+        <label><input type="checkbox" name="couleur[]" value="rouge"> Rouge</label>
+        <label><input type="checkbox" name="couleur[]" value="vert"> Vert</label>
+        <label><input type="checkbox" name="couleur[]" value="bleu"> Bleu</label>
+      </div>
+      <button type="text" class="submit">Submit</button>
+  </div>
+  </form>
+</body>
+
+</html>

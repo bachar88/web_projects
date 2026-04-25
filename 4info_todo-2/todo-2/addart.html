@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajout Article</title>
+</head>
+
+<body onload="updatePrix()">
+  <!-- TODO: A faire -->
+  <form action="addart.php" method="post" >
+    <h1>Ajout article</h1>
+    <p>Libellé</p>
+    <input type="text" name="lib" id="lib" placeholder="Libellé produit">
+    <p>Catégorie</p>
+    <select id="cat" name="cat">
+      <option value="">Séléctionner</option>
+      <option value="1">Accessoires</option>
+      <option value="2">Outillage manuel</option>
+    </select>
+    <p>Prix d'achat(HT)</p>
+    <input type="number" name="pa" id="pa" min="0" onchange="updatePrix()">
+    <p>Bénéfice%</p>
+    <input type="number" name="ben" id="ben" min="0" onchange="updatePrix()">
+    <p>Prix de vente(HT)</p>
+    <input type="number" name="pvh" id="pvh" readonly>
+    <p>Prix de vente (TTC)</p>
+    <input type="number" name="pvt" id="pvt" readonly>
+    <p>Quantité en stock</p>
+    <input type="number" name="qte" id="qte">
+    <p>TVA</p>
+    <input type="radio" name="tva" id="1" value="0.1" onchange="updatePrix()">10% <input type="radio" name="tva" id="2" value="0.13" onchange="updatePrix()">13% <input type="radio" name="tva" id="3" value="0.19" onchange="updatePrix()">19% <input type="radio" name="tva" id="4" value="0.21" onchange="updatePrix()">21%
+    <button type="submit" onsubmit="addArtVerif()">Ajouter</button>
+    <button type="reset">Annuler</button>
+  </form>
+</body>
+
+</html>

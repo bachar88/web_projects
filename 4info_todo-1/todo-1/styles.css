@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 12pt;
+  margin: 0;
+}
+
+form {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.container {
+  border: #000 solid;
+  width: 800px;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #333;
+}
+
+.container h1 {
+  text-align: center;
+}
+
+form>div {
+  margin: 10px 0;
+}
+
+form label[for] {
+  display: block;
+  font-weight: bold;
+}
+
+select,
+input[type="text"],
+input[type="number"],
+button {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 12pt;
+  width: 100%;
+  padding: 3px 10px;
+  border: #333 solid 2px;
+}
+
+button {
+  padding: 10px 20px;
+  width: initial;
+  cursor: pointer;
+  border: #333 solid 2px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.row>.col {
+  width: 29%;
+}
+
+.row>.col-1-4 {
+  width: calc(25% - 10px);
+  margin: 0 5px;
+}
+
+.row>.col-1-2 {
+  width: calc(50% - 10px);
+  margin: 0 5px;
+}
+
+.row>.col-3-4 {
+  width: calc(75% - 10px);
+  margin: 0 5px;
+}
+
+.row>.col-4-4 {
+  width: calc(75% - 10px);
+  margin: 0 5px;
+}
+
+.error {
+  background-color: #D1FAFF;
+  color: #000;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table tr:nth-of-type(even) {
+  color: #000;
+}
+
+table tr:nth-of-type(odd) {
+  background-color: #eee;
+  color: #000;
+}
+
+table th,
+table td {
+  padding: 3px;
+  border: #000 solid 1px;
+}
+
+.liste-articles th:first-of-type,
+.liste-articles td:nth-of-type(7) {
+  width: 50px;
+  text-align: center;
+}
+
+.liste-articles th:nth-of-type(3),
+.liste-articles th:nth-of-type(4),
+.liste-articles th:nth-of-type(5),
+.liste-articles th:nth-of-type(6) {
+  width: 100px;
+}
+
+.liste-articles td:first-of-type {
+  text-align: center;
+}
+
+.liste-articles td:nth-of-type(3),
+.liste-articles td:nth-of-type(4),
+.liste-articles td:nth-of-type(5),
+.liste-articles td:nth-of-type(6) {
+  text-align: right;
+}
+
+a {
+  text-decoration: none;
+  color: antiquewhite;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: yellowgreen;
+}
+
+.liste-articles a {
+  color: #666;
+}
+
+.liste-articles a:hover {
+  color: #333;
+}
+
+a.bouton {
+  display: inline-block;
+  text-decoration: none;
+  padding: 10px 20px;
+  color: #fff;
+  background-color: #666;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #333;
+  border-image: initial;
+}
+
+a.bouton:hover {
+  color: #666;
+  background-color: #fff;
+}
+
+button:hover {
+  background-color: #333;
+  color: #fff;
+}

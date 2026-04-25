@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Enregistrement d'une nouvelle activité</h1>
+    <form action="Enregistrement.php" method="post" onsubmit="return verif1()">
+        <div>
+        <label for="stat">Station :</label>
+        <select name="stat" id="stat">
+            <option value="">Choisir une station</option>
+            <option value="TROT">TROZZA</option>
+            <option value="ZAGN">ZAGHOUAN</option>
+            <option value="HANT">EL HANIA </option>
+            <option value="SDBS">SIDI BOUZID</option>
+        </select>
+            <label for="reg">Nom Région :</label>
+            <input type="text" name="reg" id="reg">
+        </div>
+        <div>
+            <label for="dt">Date Séisme</label>
+            <input type="date" name="dt" id="dt">
+            <label for="tt">Heure Séisme</label>
+            <input type="time" name="tt" id="tt">
+        </div>
+        <div>
+        <label for="mag">Magnitude :</label>
+        <input type="text" name="mag" id="mag"></div>
+        <div>
+        <label for="lat">Latitude :</label>
+        <input type="text" name="lat" id="lat"></div>
+        <div>
+        <label for="lon">Longitude :</label>
+        <input type="text" name="lon" id="lon">
+        </div>
+        <div>
+            <button type="reset">Annuler</button>
+            <button type="submit">Enregistrer</button>
+        </div>
+    </form>
+    <script src="controle.js"></script>
+</body>
+</html>

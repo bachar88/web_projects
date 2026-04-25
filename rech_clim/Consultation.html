@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Consultation</legend>
+        <form action="Consultation.php" method="post" onclick="return Test2()">
+            <div>
+            <label for="stat">Station :</label>
+            <select name="stat" id="stat">
+                <option value="">Choisir une station</option>
+                <option value="60715">Carthage</option>
+                <option value="60731">Enfidha-Aéroport</option>
+                <option value="60780">El-Borma</option>
+            </select></div>
+            <div>
+                <label for="donn">Donnée climatique : </label>
+                <input type="radio" name="donn" id="d1" value="Températuure"><label for="d1">Température</label><input type="radio" name="donn" id="d2" value="Pluie" ><label for="d2">Pluie</label>
+            </div>
+            <div>
+                <button type="reset">Annuler</button>
+                <button type="submit">Afficher</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>

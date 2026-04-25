@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opération Compte</title>
+</head>
+
+<body class="container" onload="typeOperationChanged()">
+  <h1>Opération Compte</h1>
+  <form action="operation_compte.php" method="get" onsubmit="return verifOpCompte()">
+    <label for="numcpt">Numéro de compte</label>
+    <label for="numcpt" class="numcpt-prefix"><input type="text" id="numcpt" name="numcpt"></label>
+    <label for="typeop">Type de l'opération</label>
+    <select name="typeop" id="typeop" onchange="typeOperationChanged()">
+      <option value="">Sélectioner</option>
+      <option value="VER">Versement</option>
+      <option value="RET">Retrait</option>
+      <option value="VIR">Virement</option>
+    </select>
+    <label for="mnt">Montant</label>
+    <input type="number" name="mnt" id="mnt" min="0" step="0.1">
+    <div id="compte-dest">
+      <label for="numcpt-vir">Numéro de compte destination</label>
+      <label for="numcpt-vir" class="numcpt-prefix"><input type="text" id="numcpt-vir" name="numcpt-vir"></label>
+    </div>
+    <button type="submit">Réaliser Opération</button>
+  </form>
+  <script src="controles.js"></script>
+</body>
+
+</html>

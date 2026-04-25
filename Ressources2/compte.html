@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="controles.js"></script>
+    <fieldset>
+        <legend>Ouvrir un nouveau compte</legend>
+        <form action="compte.php" method="post" onsubmit="return verif1()">
+            <div>
+            <label for="type">Type de compte </label>
+            <input type="radio" name="type" id="t1" value="E" >Epargne
+            <input type="radio" name="type" id="t2" value="C">Courant
+            </div>
+            <div>
+                <label for="num">Numéro de compte</label>
+                <input type="text" name="num" id="num">
+            </div>
+            <div>
+                <label for="cin">CIN Client</label>
+                <input type="text" name="cin" id="cin">
+            </div>
+            <div>
+                <label for="sol">Solde</label>
+                <input type="text" name="sol" id="sol">
+            </div>
+            <div>
+                <button type="submit">Valider</button>
+                <button type="reset">Annuler</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>

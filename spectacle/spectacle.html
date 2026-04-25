@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="f()">
+    <fieldset>
+    <legend>Ajout d'un spectacle</legend>
+    <label for="piece">Pièce</label>
+    <form action="ajout.php" method="post" onsubmit="return verif()">
+    <select name="piece" id="piece">
+        <option value="">Choisir une pièce</option>
+        <option value="1">Le trésor</option>
+        <option value="2">Le peche du succès</option>
+        <option value="3">Le gardien</option>
+        <option value="4">Les soldats de la lune</option>
+        <option value="5">L'éternel retour</option>
+    </select>
+    <select name="salle" id="salle">
+        <option value="">Choisir une salle</option>
+        <option value="TM">Theatre Municipal</option>
+        <option value="QA">Quatrième Art</option>
+        <option value="EN">L'Etoile du Nord</option>
+        <option value="EA">Espace Artisto</option>
+    </select>
+    <label for="jj">Date du spectacle</label>
+    <input type="number" name="jj" id="jj" min="1" max="31">/<input type="number" name="dd" id="dd" min="1" max="12">/<input type="number" name="yy" id="yy" min="2000" max="2030">
+    <button type="reset">Annuler</button>
+    <button type="submit">Ajouter</button>
+    </form>
+    </fieldset>
+    <script src="controle.js"></script>
+</body>
+</html>

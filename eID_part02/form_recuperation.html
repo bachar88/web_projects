@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>E-Haouia Mobile</h1>
+    </header>
+    <nav>
+        <div id="nav">
+            <a href="#">Accueil</a>
+            <a href="form.html">Inscription</a>
+        </div>
+    </nav>
+    <main>
+    <div id="cont">
+        <h1>Inscription</h1>
+        <img src="e-haouia.png" alt="haouia">
+    </div>
+    <div id="form">
+        <form action="recuperation.php" method="post" onsubmit="return creerIdMobile()">
+        <div class="inp">
+            <h4>CIN*</h4>
+            <input type="text" name="cin" id="cin" placeholder="Numéro CIN">
+        </div>
+        <div class="inp">
+            <h4>GSM*</h4>
+            <input type="text" name="gsm" id="gsm" placeholder="Numéro Téléphone">
+        </div>
+        <div class="inp1">
+            <button type="submit">Récupérer</button>
+            <img src="e-haouia-2.png" alt="haouia2">
+
+        </div>
+        <a href="form_inscription.html">Je m'inscris</a>
+    </form>
+    </div>
+    <div id="msg"></div>
+    </main>
+    <footer>
+        <p>Tous droits réservés 2023-2024</p>
+    </footer>
+    <script>
+        function creerIdMobile() {
+            const cin= document.getElementById('cin').value;
+            const gsm= document.getElementById('gsm').value;
+            if (cin.length!=8 || !isNumerique(cin)) {
+                alert("vérifier cin");
+                return false;
+            }
+            if (gsm.length!=8 || !isNumerique(gsm)) {
+                alert("vérifier cin");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</body>
+</html>

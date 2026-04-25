@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="haouia.css">
+</head>
+<body>
+    <header>
+        <h1>E-Haouia Mobile</h1>
+    </header>
+    <nav>
+        <div id="nav">
+            <a href="#">Accueil</a>
+            <a href="form.html">Inscription</a>
+        </div>
+    </nav>
+    <main>
+    <div id="cont">
+        <h1>Inscription</h1>
+        <img src="e-haouia.png" alt="haouia">
+    </div>
+    <div id="form">
+        <form action="#" method="post" onsubmit="return creerIdMobile()">
+        <div class="inp">
+            <h4>CIN*</h4>
+            <input type="text" name="cin" id="cin" placeholder="Numéro CIN">
+        </div>
+        <div class="inp">
+            <h4>GSM*</h4>
+            <input type="text" name="gsm" id="gsm" placeholder="Numéro Téléphone">
+        </div>
+        <div class="inp">
+            <h4>EMAIL*</h4>
+            <input type="text" name="email" id="email" placeholder="Adresse Email">
+        </div>
+        <div class="inp1">
+            <button type="submit">Créer Mobile-ID</button>
+            <img src="e-haouia-2.png" alt="haouia2">
+
+        </div>
+    </form>
+    </div>
+    <div id="msg"></div>
+    </main>
+    <footer>
+        <p>Tous droits réservés 2023-2024</p>
+    </footer>
+    <script>
+        
+        function genererIDMobile(cinn,tell,emai) {
+            var ch="";
+            ch=ch+tell.substring(0,2);
+            ch+=cinn.substr(4,4);
+            const p=emai.indexOf("@");
+            ch+=(emai.substring(p-2,p)).toUpperCase();
+            return ch
+        } 
+        function creerIdMobile() {
+            const cinn= document.getElementById('cin').value;
+            const tell= document.getElementById('gsm').value;
+            const emai= document.getElementById('email').value;
+            const msg= document.getElementById('msg');
+            var i=-1;
+            if (cinn.length<8) {
+                return false;
+                alert("CIN invalide ! ");
+            }
+            do {
+                i++;
+            } while ( i<cinn.length &&"0"<=cinn[i]&&cinn[i]<="9" );
+            if (i<cinn.length) {
+                alert("CIN invalide ! ");
+                return false;
+            }
+            if (tell.length<8) {
+                return false;
+            }
+            var i=-1;
+            do {
+                i++;
+            } while ( i<tell.length &&"0"<=tell[i]<="9" );
+            if (i<tell.length) {
+                return false;
+            }
+            if (emai.indexOf("@")<0) {
+                return false;
+            }
+            if (emai.indexOf(".")<0) {
+                return false
+            }
+            if (emai.indexOf(".")<emai.indexOf("@")) {
+                return false
+            }
+            ch=emai.substring(0,emai.indexOf("@"));
+            if (ch=="") {
+                return false;
+            }
+            ch=emai.substring(emai.indexOf("@")+1,emai.indexOf("."));
+
+            if (ch=="") {
+                return false;
+            }
+            ch=emai.substring(emai.indexOf(".")+1);
+            if (ch=="") {
+                return false;
+            }
+            msg.textContent="Votre MobileID est : "+genererIDMobile(cinn,tell,emai);
+            return false;
+        }
+
+    </script>
+</body>
+</html>

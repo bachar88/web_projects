@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="haouia.css">
+    <title>Document</title>
+    
+</head>
+<body>
+    <header>
+        <h1>E-Haouia Mobile</h1>
+    </header>
+    <nav>
+        <div id="nav">
+            <a href="#">Accueil</a>
+            <a href="form.html">Inscription</a>
+        </div>
+    </nav>
+    <main>
+    <div id="cont">
+        <h1>Inscription</h1>
+        <img src="e-haouia.png" alt="haouia">
+    </div>
+    <div id="form">
+        <form action="inscription.php" method="post" onsubmit="return creerIdMobile()">
+        <div class="inp">
+            <h4>CIN*</h4>
+            <input type="text" name="cin" id="cin" placeholder="Numéro CIN">
+        </div>
+        <div class="inp">
+            <h4>GSM*</h4>
+            <input type="text" name="gsm" id="gsm" placeholder="Numéro Téléphone">
+        </div>
+        <div class="inp">
+            <h4>EMAIL*</h4>
+            <input type="text" name="email" id="email" placeholder="Adresse Email">
+        </div>
+        <div class="inp1">
+            <button type="submit">Créer Mobile-ID</button>
+            <img src="e-haouia-2.png" alt="haouia2">
+
+        </div>
+    </form>
+    </div>
+    <div id="msg"></div>
+    </main>
+    <footer>
+        <p>Tous droits réservés 2023-2024</p>
+    </footer>
+    <script>
+        function genererMobileId(cin,gsm,email) {
+            let id=gsm.substring(0,2);
+            id+=cin.substring(4);
+            const p=email.indexOf("@");
+            id=id+((email.substring(p-2,p)).toUpperCase());
+            return id;
+        }
+        function isNumerique(ch) {
+            let i=-1;
+            do {
+                i++;
+            } while (i<ch.length && "0"<=ch[i]&& ch[i]<="9");
+            return i=ch.length;
+        }
+        function verifemail(ch) {
+            if (ch.indexOf("@")<0 || ch.indexOf(".")<0 ||ch.indexOf(".")<ch.indexOf("@")) {
+                return false;
+            }
+
+            if (ch.substring(0,ch.indexOf("@"))==""||ch.substring(ch.indexOf("@")+1,ch.indexOf("."))=="" ||ch.substring(ch.indexOf(".")+1)=="") {
+                return false;
+            }
+            return true;
+        }
+        function creerIdMobile() {
+            const cin= document.getElementById('cin').value;
+            const gsm= document.getElementById('gsm').value;
+            const email= document.getElementById('email').value;
+            if (cin.length!=8 || !isNumerique(cin)) {
+                alert("vérifier cin");
+                return false;
+            }
+            if (gsm.length!=8 || !isNumerique(gsm)) {
+                alert("vérifier cin");
+                return false;
+            }
+            if (! verifemail(email)) {
+                alert("verifier email");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</body>
+</html>

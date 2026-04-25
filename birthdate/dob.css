@@ -1,0 +1,11 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+form{
+    width: 180px;
+    border-radius: 10px;
+    text-align: center;
+}

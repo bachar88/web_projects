@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="init()">
+    <form method="post" action="code.php" onsubmit="return code()">
+        <h1>Inscription Code</h1>
+        <div>
+            <label for="type">Type Permis</label>
+            <select name="type" id="type" onchange="activer()">
+                <option value="">Sélectionner</option>
+                <option value="A">A</option>
+                <option value="A">B</option>
+                <option value="Autre">Autre</option>
+            </select>
+            <label for="prc">Précisez</label>
+            <input type="text" name="prc" id="prc" disabled>
+        </div>
+        <div>
+            <label for="mat">Matricule</label>
+            <input type="text" name="mat" id="mat">
+            <label for="dt">Edité le</label>
+            <input type="date" name="dt" id="dt">
+        </div>
+        <div>
+            <label for="np">Nom & Prénom</label>
+            <input type="text" name="np" id="np">
+            <label for="email">Email</label>
+            <input type="text" name="email" id="email">
+        </div>
+        <button type="submit" >S'inscrire</button>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>

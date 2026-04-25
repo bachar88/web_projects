@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="Controle.js"></script>
+    <fieldset>
+        <legend>Statistiques</legend>
+        <form action="Statistiques.php" method="post" onsubmit="return test2()">
+        <label for="th">Thème du sondage</label>
+        <select name="th" id="th">
+            <option value="">Choisir un thème</option>
+            <option value="1">Les réseaux sociaux</option>
+            <option value="2">Les jeux vidéos</option>
+        </select>
+        <button type="submit">Editer</button>
+        </form>
+    </fieldset>
+</body>
+</html>

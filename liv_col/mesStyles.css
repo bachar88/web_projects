@@ -1,0 +1,9 @@
+h1:hover{
+    translate: 20%;
+}
+#cin,#cp{
+    width: 70px;
+}
+input{
+    font-size: 14px;
+}

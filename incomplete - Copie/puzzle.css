@@ -1,0 +1,17 @@
+#cont{
+    border: 2px solid;
+    background-color: salmon;
+    color: dimgrey;
+    width: 600px;
+    height: 500px;
+    margin: 0 auto;
+}
+.image{
+    width: 400px;
+    height: 100px;
+    margin: 15px;
+}
+img{
+    width:  400px;
+    height: 100px;
+}

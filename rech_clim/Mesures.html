@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="controle.js"></script>
+    <fieldset>
+        <legend>Ajout des mesures</legend>
+        <form action="Mesures.php" method="post" onclick="return Test1()">
+            <div>
+            <label for="id">Station : </label>
+            <select name="id" id="id">
+                <option value="">Choisir une station</option>
+                <option value="60715">Carthage</option>
+                <option value="60731">Enfidha-Aéroport</option>
+                <option value="60780">El-Borma</option>
+            </select>
+            <label for="saison"> Saison : </label>
+            <select name="saison" id="saison">
+                <option value="">Choisir une saison</option>
+                <option value="Hiver">Hiver</option>
+                <option value="Printemps">Printemps</option>
+                <option value="Eté">Eté</option>
+                <option value="Automne">Automne</option>
+            </select>
+            </div>
+            <div>
+                <label for="ann">Année : </label>
+                <input type="radio" name="ann" id="a1" value="2018"><label for="a1">2018</label><input type="radio" name="ann" id="a2" value="2019"><label for="a2">2019</label>
+            </div>
+            <div>
+                <label for="temp">Température : </label>
+                <input type="number" name="temp" id="temp" step="0.01">(°C)
+                <label for="pluie">Pluie : </label>
+                <input type="number" name="pluie" id="pluie">(mm)
+            </div>
+            <div>
+                <button type="reset">Annuler</button>
+                <button type="submit" >Ajouter</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>

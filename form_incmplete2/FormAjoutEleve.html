@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <form action="AjoutEleve.php" method="post">
+        <div class="inp">
+            <h3>Identifiant</h3>
+            <input type="text" name="id" id="id">
+        </div>
+        <div class="inp">
+            <h3>Nom & Prénom</h3>
+            <input type="text" name="np" id="np">
+        </div>
+        <div class="inp">
+            <h3>Genre</h3>
+            <label for="G">
+            <input type="radio" name="genre" id="G" value="G">Garçon</label>
+            <label for="F"><input type="radio" name="genre" id="F" value="F">Fille</label>
+        </div>
+        <div class="inp">
+            <label for="DC1">DC1
+            <input type="number" name="DC1" id="DC1" min="0" max="20" step="0.25"></label>
+            <label for="DC2">DC2
+            <input type="number" name="DC2" id="DC2" min="0" max="20" step="0.25"></label>
+            <label for="DS">DS
+            <input type="number" name="DS" id="DS" min="0" max="20" step="0.25"></label>
+
+        </div>
+        <button type="submit">Ajouter</button>
+        <a href="ListeEleves.php">Annuler</a>
+    </form>
+</body>
+</html>

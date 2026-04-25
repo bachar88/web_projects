@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulter Solde</title>
+</head>
+
+<body class="container" onload="fillDates()">
+  <h1>Consulter solde du compte</h1>
+  <form action="consulter.php" method="get" onsubmit="return verifCompte()">
+    <label for="numcpt">Numéro de compte</label>
+    <label for="numcpt" class="numcpt-prefix"><input type="text" id="numcpt" name="numcpt"></label>
+    <label for="sdt">Date Début</label>
+    <label for="sdt"><input type="date" id="sdt" name="sdt"></label>
+    <button type="submit">Consulter</button>
+  </form>
+  <script src="controles.js"></script>
+</body>
+
+</html>

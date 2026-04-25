@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Création d'un nouveau compte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="container">
+  <h1>Création d'un nouveau compte</h1>
+  <form action="creat_compte.php" method="post" onsubmit="return verifInfosCompte()">
+  <div id="cont">  
+    <label for="numcin">CIN</label>
+    <input type="text" id="numcin" name="numcin">
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom">
+    <label for="prenom">Prénom</label>
+    <input type="text" id="prenom" name="prenom">
+    <label for="tel">Téléphone</label>
+    <input type="text" id="tel" name="tel"></div>
+    <div id="con">
+    <label for="typecpt">Type Compte</label>
+    <label><input type="radio" name="typecpt" id="typecpt-1" value="Courant"> Compte Courant</label>
+    <label><input type="radio" name="typecpt" id="typecpt-2" value="Epargne"> Compte Epargne</label>
+    <label for="mnt">Montant Initial</label>
+    <input type="number" name="mnt" id="mnt" min="10" step="0.1"></div>
+    <button type="submit">Créer</button>
+  </form>
+  <script src="controles.js"></script>
+  
+</body>
+
+</html>

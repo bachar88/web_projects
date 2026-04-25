@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+    <div id="date" >x</div>
+    <div id="time">y</div>
+    <script>
+        function updateTime() {
+        const date=document.getElementById('date');
+        const time=document.getElementById('time');
+        const curDate=new Date();
+        const datee=curDate.toLocaleDateString("fr-fr");
+        date.textContent=datee;
+        const timee=curDate.toLocaleTimeString("fr-fr");
+        time.textContent=timee;
+        } 
+        updateTime();
+        setInterval(updateTime,1000);
+
+        
+    </script>
+</body>
+</html>

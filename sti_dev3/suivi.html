@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="suivi.php" method="post">
+        <fieldset>
+            <legend>Suivi des colis</legend>
+            <label for="dtd">Période de dépot entre les dates</label>
+            <input type="date" name="dtd" id="dtd">
+            <label for="dtf">et</label>
+            <input type="date" name="dtf" id="dtf">
+            <label>Etat de livraison</label>
+            <input type="checkbox" name="nl" id="nl" value="0" checked> <label for="nl">Non livré</label>
+            <input type="checkbox" name="l" id="l" value="1"> <label for="l">livré</label>
+            <div>
+                <button type="reset">Annuler</button>
+                <button type="submit">Afficher</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

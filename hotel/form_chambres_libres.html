@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Consultation des chambres Libres</h1>
+        <p>Remplir le formulaire ci-dessous pour consulter la liste des chambres libres de la chaine</p>
+        <form action="form_chambres_libres.php" method="get">
+            <div class="block">
+                Hotel
+                <select name="hotel" id="hotel">
+                    <optgroup label="Djerba">
+                        <option value="DJ_HPT">Hasdrubal Prestige Thalassa & Spa Djerba</option>
+                    </optgroup>
+                    <optgroup label="Monastir">
+                        <option value="MO_HM">Hotel Mezri</option>
+                        <option value="MO_HSMB">Hilton Skanes Monastir Beach Resort</option>
+                    </optgroup>
+                    <optgroup label="Sousse">
+                        <option value="SO_MRS">Marhaba Royal Salem</option>
+                        <option value="SO_PMR">Sousse Pearl Marriott Resort & Spa</option>
+                    </optgroup>
+                </select>
+            </div>
+            <div class="block">
+                Date
+                <input type="date" name="date" id="date">
+            </div>
+            <button type="submit">Chercher...</button>
+        </form>
+    </div>
+</body>
+</html>

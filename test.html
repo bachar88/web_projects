@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table>
+        <caption>Tableau</caption>
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>2</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3</td>
+        </tr>
+    </table>
+    <ul>
+        <li>aaaa</li>
+        <li>aa4444</li>
+    </ul>
+    <a href="https://www.youtube.com/watch?v=Hga_yJ2-O54">HERE</a>
+    <cite>moh</cite>
+    <input type="number" name="in" id="in" list="num">
+    <datalist id="num">
+        <option value="0">0</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+    </datalist>
+    <details>
+        <summary>Aber nein</summary>
+        <p>HAllo</p>
+        <p><mark> Wie geht's dir?</mark></p>
+    </details>
+    <figure>
+        <img src="todo/boissons/boga-cidre.jpg" height="100px" width="100px" alt="boga">
+        <figcaption>This is a bottle of a tunisian soda</figcaption>
+    </figure>
+    <input type="text" id="in1" onmouseover="f1()" onchange="f2()">
+    <input type="date" name="dt" id="dt" onchange="f3()">
+    <input type="time" name="tt" id="tt" onchange="f3()">
+    <div id="msg"></div>
+
+        <input type="date" name="dt1" id="dt1">
+        <div id="msg1" style="border: solid black 2px; width: 50px; height: 25px;"></div>
+        <button onclick="f4()">Afficher</button>
+    </form>
+    <script>
+        function f1() {
+            const inp=document.getElementById("in1");
+            inp.style.backgroundColor="red";
+        }
+        function f2() {
+            const inp=document.getElementById("in1");
+            inp.style.backgroundColor="blue";
+        }
+        function f3() {
+            const dt=document.getElementById("dt").value;
+            const tt=document.getElementById("tt").value;
+            const msg=document.getElementById("msg");
+            const date=new Date();
+            const date1=date.toISOString();
+            msg.innerHTML=dt+"<hr>"+tt+"<hr>"+date1.substr(0,10)+"<hr>"+date1.substr(11,5);
+
+
+        }
+        function f4() {
+            const dt=document.getElementById("dt1").value;
+            const msg=document.getElementById("msg1");
+            msg.textContent=dt;
+        }
+    </script>
+</body>
+</html>

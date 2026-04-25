@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Anime Puzzle Form </h1>
+    <form action="puzzle.php" method="get" id="f">
+        <div class="range">
+        <p>Top image</p>
+        <input type="range" name="top" id="topp" min="1" max="6" value="1"> <div id="msg1">1</div>
+        </div>
+        <div class="range">
+        <p>Middle image</p>
+        <input type="range" name="middle" id="mid"  min="1" max="6" value="1"><div id="msg2">1</div>
+        </div>
+        <div class="range">
+        <p>Bottom image </p>
+        <input type="range" name="bottom" id="bot" min="1" max="6" value="1"><div id="msg3">1</div>
+        </div>
+        <div class="range">
+        <button type="submit">Render Puzzle</button>
+        </div>
+        <script src="puzzle.js"></script>
+    </form>
+</body>
+</html>

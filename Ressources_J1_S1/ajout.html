@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <script src="controles.js"></script>
+    <form action="ajout.php" method="post" onsubmit="verif()">
+    <fieldset>
+        <legend>Ajout d'un habit</legend>
+        <div class="inp">
+            <label for="cat">Catégorie</label>
+            <select name="cat" id="cat">
+                <option value="">Sélectionner une catégorie</option>
+                <option value="1">Robe de soiréé</option>
+                <option value="2">Robe de mariée</option>
+                <option value="3">Caftan</option>
+                <option value="4">Costume</option>
+                <option value="5">Jebba</option>
+            </select>
+        </div>
+        <div class="inp">
+            <label for="desc">Description</label>
+            <input type="text" name="desc" id="desc">
+        </div>
+        <div class="inp">
+            <label for="taille">Taille</label>
+            <input type="radio" name="taille" id="S" value="S">S
+            <input type="radio" name="taille" id="M" value="M">M
+            <input type="radio" name="taille" id="L" value="L">L
+            <input type="radio" name="taille" id="XL" value="XL">XL
+        </div>
+        <div class="inp">
+            <label for="prix">Prix de location</label>
+            <input type="number" name="prix" id="prix">DT
+        </div>
+        <button type="reset">Annuler</button> <button type="submit">Ajouter</button>
+    </fieldset>
+</form>
+</body>
+</html>

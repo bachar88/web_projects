@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="controle.js"></script>
+    <fieldset>
+        <legend>Enregistrement d'un testeur</legend>
+        <form action="enregistrement.php" method="post" >
+            <div class="in">
+                <label for="num">N° Permis :</label>
+                <input type="text" name="num" id="num">
+            </div>
+            <div class="in">
+                <label for="nom">Nom :</label>
+                <input type="text" name="nom" id="nom">
+            </div>
+            <div class="in">
+                <label for="prenom">Prénom :</label>
+                <input type="text" name="prenom" id="prenom">
+            </div>
+            <div class="in">
+                <label for="g">Genre :</label>
+                <input type="radio" name="g" id="g1" value="F"><label for="g1">Féminin</label>
+                <input type="radio" name="g" id="g2" value="M"><label for="g2">Masculin</label>
+            </div>
+            <div>
+                <button type="reset">Annuler</button>
+                <button type="submit" onclick="return verif1()">Ajouter</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recherche Compte</title>
+</head>
+
+<body class="container">
+  <h1>Recherche d'un compte</h1>
+  <form action="rechcompte.php" method="get" onsubmit="return verifCIN()">
+    <label for="numcin">CIN</label>
+    <label for="numcin" id="numcin-prefix"><input type="text" id="numcin" name="numcin"></label>
+    <button type="submit">Rechercher</button>
+  </form>
+  <script src="controles.js"></script>
+</body>
+
+</html>

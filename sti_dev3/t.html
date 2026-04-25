@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="mesStyles.css">
+</head>
+
+<body>
+
+  <fieldset>
+    <legend>Enregistrement d'un colis</legend>
+    <form action="enregistrement.php" method="post" onsubmit="return verif1()">
+      <fieldset>
+        <legend>Expéditeur</legend>
+        <label for="cin">Cin</label>
+        <input type="text" name="cin" id="cin">
+      </fieldset>
+      <fieldset>
+        <legend>Destinaire</legend>
+        <label for="np">Nom & prenom</label>
+        <input type="text" name="np" id="np">
+        <label for="adr">Adresse</label>
+        <input type="text" name="adr" id="adr">
+        <label for="code">Code postal</label>
+        <input type="number" name="code" id="code">
+      </fieldset>
+      <fieldset>
+        <legend>Colis</legend>
+        <label for="fr">Fragile</label>
+        <input type="radio" name="fr" id="f1" value="F">Oui
+        <input type="radio" name="fr" id="f2" value="N">Non
+        <label for="tr">Transporteur</label>
+        <select name="tr" id="tr">
+          <option value="">Sélectionner un transporteur </option>
+          <option value="AE512">FastColis</option>
+          <option value="BC542">Express Service</option>
+          <option value="B2355">RapideLiv</option>
+        </select>
+      </fieldset>
+      <button type="reset">Annuler</button>
+      <button type="submit">Ajouter</button>
+    </form>
+  </fieldset>
+  <script src="controles.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Questionnaire d'évaluation à chaud d'une formation</legend>
+        <form action="Satisfaction.php" method="post">
+            <div>
+            <label for="num">N° d'inscription : </label>
+            <input type="text" name="num" id="num"></div>
+            <div>
+            <label for="forma">Formation suivie : </label>
+            <select name="forma">
+                <option value="">-Sélectionner une formation-</option>
+                <option value="1">Développeur Web</option>
+                <option value="2">Data Scientist</option>
+                <option value="3">Graphic Design</option>
+                <option value="4">Cybersécurité</option>
+                <option value="5">Software Testing</option>
+            </select></div>
+            <div>
+            <label for="niv">A l'issue de votre formation , etes-vous satisfait?</label>
+            <input type="radio" name="niv" id="5a" value="5">Très satisfait
+            <input type="radio" name="niv" id="4a" value="4">Satisfait
+            <input type="radio" name="niv" id="3a" value="3">Neutre
+            <input type="radio" name="niv" id="2a" value="2">Pas satisfait
+            <input type="radio" name="niv" id="1a" value="1">Pas du tout</div>
+            <div>
+            <button type="submit">Vérifier</button>
+            <button type="reset">Annuler</button></div>
+        </form>
+    </fieldset>
+</body>
+</html>

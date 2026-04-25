@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <script src="controles.js"></script>
+    <form action="location.php" method="post" onsubmit="verif2">
+    <fieldset>   
+        <legend>Location d'un habit</legend>
+        <div class="inp">
+        <label for="code">Code habit</label>
+        <input type="text" name="code" id="code">
+        </div>
+        <div class="inp">
+        <label for="cin">Cin client</label>
+        <input type="text" name="cin" id="cin">
+        </div>
+        <div class="inp">
+        <label for="dur">Durée location</label>
+        <input type="text" name="dur" id="dur">
+        </div>
+        <button type="reset">Annuler</button>
+        <button type="submit">Louer</button>
+    </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajout Article</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- TODO: lier ce fichier à la feuille de styles : styles.css-->
+</head>
+
+<body onload="return updatePrix()">
+  <!-- TODO: déclencher la fonction updatePrix() au chargement de la page-->
+  <div class="container">
+    <h1>Ajout article</h1>
+    <!-- TODO: 
+      - soumettre les données au fichier addart.php
+      - appeler la fonction addArtVerif() pour vérifier les données
+    -->
+    <form method="post" action="addart.php" onsubmit="return addArtVerif()">
+      <div class="row">
+        <div class="col-3-4">
+          <label for="libArt">Libellé</label>
+          <input type="text" id="libArt" name="libArt" placeholder="Libellé produit">
+        </div>
+        <div class="col-1-4">
+          <label for="idCat">Catégorie</label>
+          <!-- TODO: Liste déroulante catégorie -->
+          <select name="idCat" id="idCat">
+            <option value="">Choisissez un article</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-1-4">
+          <label for="achat">Prix d'achat (HT)</label>
+          <!-- TODO:
+            - Attribut min
+            - déclencher la fonction updatePrix()
+          -->
+          <input type="number" name="achat" id="achat" placeholder="Prix d'achat" step="0.001" value="0" min="0" onchange="return updatePrix()">
+        </div>
+        <div class="col-1-4">
+          <label for="benefice">Bénéfice %</label>
+          <!-- TODO:
+            - Attribut min
+            - déclencher la fonction updatePrix()
+          -->
+          <input type="number" name="benefice" id="benefice" placeholder="Bénéfice" step="0.001" value="10" min="0" onchange="return updatePrix()">
+        </div>
+        <div class="col-1-4">
+          <label for="vente">Prix de vente (HT)</label>
+          <!-- TODO: champ en lecture seule -->
+          <input type="number" name="vente" id="vente" placeholder="Prix de vente" readonly>
+        </div>
+        <div class="col-1-4">
+          <label for="vente-ttc">Prix de vente (TTC)</label>
+          <!-- TODO: champ en lecture seule -->
+          <input type="number" name="vente_ttc" id="vente-ttc" placeholder="Prix TTC" readonly>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-1-4">
+          <label for="stock">Quantité en stock</label>
+          <input type="number" name="qtestock" id="qtestock" value="0.0" step="0.001">
+        </div>
+        <div class="col-3-4">
+          <label for>TVA</label>
+          <!-- TODO: Boutons radios
+            - attributs values
+            - déclencher la fonction updatePrix()
+           -->
+           <input type="radio" name="tva" id="XL" onchange="updatePrix()">XL<input type="radio" name="tva" id="L" onchange="updatePrix()">L<input type="radio" name="tva" id="M" onchange="updatePrix()">M<input type="radio" name="tva" id="S" onchange="updatePrix()">S
+        </div>
+      </div>
+      <div>
+        <button type="submit">Ajouter</button>
+        <a href="listeart.php" class="bouton">Annuler</a>
+      </div>
+    </form>
+    <!-- TODO: JavaScript dans le fichier myscripts.js -->
+    <script src="myscripts.js"></script>
+  </div>
+</body>
+
+</html>

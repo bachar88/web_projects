@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="controle.js"></script>
+    <fieldset>
+        <legend>Evaluation d'un modèle :</legend>
+        <form action="evaluation.php" method="post" >
+            <div class="in">
+                <label for="num">N° Permis :</label>
+                <input type="text" name="num" id="num">
+                <label for="mod">Modèle testé :</label>
+                <select name="mod" id="mod">
+                    <option value="">Choisir un modèle</option>
+                    <option value="15">WALLYS IRIS</option>
+                    <option value="26">WALLYS 619</option>
+                    <option value="38">WALLYS 216</option>
+                </select>
+            </div>
+            <div class="in">
+                <p>Notes attribuées :</p>
+                <label for="sec">Sécurité :</label>
+                <input type="number" name="sec" id="sec">
+                <label for="con">Conduite :</label>
+                <input type="number" name="con" id="con">
+                <label for="conf">Confort :</label>
+                <input type="number" name="conf" id="conf">
+            </div>
+            <div class="in">
+                <label for="ok">JE ne suis pas un robot : </label>
+                <input type="checkbox" name="ok" id="ok">
+            </div>
+            <div class="in">
+                <button type="reset">Annuler</button>
+                <button type="submit" onclick="return verif2() ">Valider</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>

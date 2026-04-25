@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="controle.js"></script>
+    <h1>Consultation des activités sismiques</h1>
+    <form action="Consultation.php" method="post" onsubmit="return verif2()">
+        <label for="stat">Station</label>
+        <select name="stat" id="stat">
+            <option value="">Choisir une station</option>
+            <option value="TROT">TROZZA</option>
+            <option value="ZAGN">ZAGHOUAN</option>
+            <option value="HANT">EL HANIA </option>
+            <option value="SDBS">SIDI BOUZID</option>
+        </select>
+        <label for="ann">Année :</label>
+        <input type="radio" name="ann" id="a1" value="2022">2022<input type="radio" name="ann" id="a2" value="2023">2023<input type="radio" name="ann" id="a3" value="2024">2024
+        <div>
+            <button type="reset">Annuler</button>
+            <button type="submit">Afficher</button>
+        </div>
+    </form>
+
+</body>
+</html>

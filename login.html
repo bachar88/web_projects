@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="login.php" method="post" id="loginForm" onsubmit="return validateLogin()">
+    <div>
+    <label for="user">username</label>
+    <div><input type="text" name="user" id="user" placeholder="Enter email">
+    </div>
+        <label>we'll never share your username with anyone else</label>
+    </div>
+    <div>
+    <br>
+    <label for="pass">Password</label>  
+    <div><input type="password" name="pass" id="pass" placeholder="Enter password">
+    </div>
+    </div>
+    <div>
+        <button type="submit">Login</button>
+    </div>
+    </form>
+    <script src="login.js"></script>
+</body>
+</html>
